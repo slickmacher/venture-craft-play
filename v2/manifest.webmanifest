@@ -1,0 +1,17 @@
+{
+  "name": "Venture Craft",
+  "short_name": "Venture Craft",
+  "description": "Start a business and keep it alive: one set of decisions every quarter, with real-world odds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0d22",
+  "theme_color": "#131735",
+  "categories": ["education", "games", "business"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
