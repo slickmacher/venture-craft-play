@@ -1,7 +1,7 @@
 // Venture Craft offline support. The whole game is one HTML file, so caching it is enough:
 // fetch the newest version when online, fall back to the saved copy when offline.
 const CACHE = 'venture-craft-v1';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const FILES = ['./', './index.html', './manifest.webmanifest', './favicon.svg', './favicon-32.png', './favicon-16.png', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './icon-maskable.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
